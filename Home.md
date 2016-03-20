@@ -9,7 +9,7 @@ C/C++ code for solving math problems and proving doubtful answers given.
   
 **Projects Details**  
 * 001_2017수능특강p16Q1  
- Solving the question no.1 at <수능특강 확률과통계>, page 16, I wondered how come there are so many functions meets that condition. Then I decided to take a look at all those functons available, thus I build this one.  
+ Solving the question no.1 at <수능특강 확률과통계>, page 16, I wondered how come there are so many functions meets that condition. Then I decided to take a look at all those functons available, built this one.  
   
  
 ------------------------------------------------------------------
